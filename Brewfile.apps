@@ -1,0 +1,13 @@
+# Daily desktop tools
+cask "arc"
+cask "cmux"
+cask "cursor"
+cask "docker"
+cask "figma"
+cask "iterm2"
+cask "notion"
+cask "obsidian"
+cask "raycast"
+
+# Fonts
+cask "font-noto-sans-cjk-kr"

@@ -1,0 +1,27 @@
+.DS_Store
+Brewfile.lock.json
+
+# Machine-private files
+git/.gitconfig.local
+**/.gitconfig.local
+**/hosts.yml
+**/*.local
+**/*.local.json
+**/*.local.yml
+**/*.local.yaml
+
+# Secrets and auth state
+**/*token*
+**/*secret*
+**/*credential*
+**/*credentials*
+**/.ssh/
+**/.npmrc
+**/.netrc
+
+# Shell/runtime state
+**/.zsh_history
+**/.zcompdump*
+**/.zsh_sessions/
+**/.cache/
+**/configstore/
