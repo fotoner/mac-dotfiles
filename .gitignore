@@ -18,6 +18,10 @@ git/.gitconfig.local
 **/.ssh/
 **/.npmrc
 **/.netrc
+**/.claude.json
+**/.claude.json.*
+**/auth.json
+**/oauth_creds.json
 
 # Shell/runtime state
 **/.zsh_history

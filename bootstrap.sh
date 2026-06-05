@@ -15,7 +15,7 @@ Options:
   --minimal      Install only core bootstrap packages.
   --dev          Install core + CLI development packages. This is the default.
   --full         Install core + dev + GUI apps + AI CLIs.
-  --vscode       Also install VS Code extensions from Brewfile.vscode.
+  --vscode       Also install editor extensions (Brewfile.vscode) into code/cursor.
   --dry-run      Check what is missing and preview Stow links without installing.
   --no-dotfiles  Install packages only; skip Stow links.
   -h, --help     Show this help.
