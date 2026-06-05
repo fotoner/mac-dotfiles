@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PACKAGES=(zsh git gh)
+PACKAGES=(zsh git gh nvim ghostty cursor)
 DRY_RUN=0
 
 if [[ "${1:-}" == "--dry-run" ]]; then
