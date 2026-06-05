@@ -15,5 +15,11 @@
 	trustExitCode = true
 [url "https://github.com/guansss/CubismWebFramework.git"]
 	insteadOf = git@github.com:guansss/CubismWebFramework.git
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
 [include]
 	path = ~/.gitconfig.local
