@@ -1,0 +1,25 @@
+# Ghostty configuration
+# 전체 옵션 보기: ghostty +show-config --default --docs
+# 재적용: Cmd+Shift+, (재시작 불필요)
+
+# 폰트 (기본값 사용 중 — 바꾸려면 주석 해제)
+# font-family = "D2Coding ligature"
+# font-size = 13
+
+# 테마 (라이트/다크 분리하려면 아래 주석 줄로 교체)
+theme = 0x96f
+# theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# 창 외관
+background-opacity = 0.90
+background-blur = 5
+window-padding-x = 10
+window-padding-y = 10
+macos-titlebar-style = transparent
+
+# 커서
+cursor-style = block
+cursor-style-blink = false
+
+# 키바인딩
+keybind = cmd+enter=toggle_fullscreen

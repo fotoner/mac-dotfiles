@@ -1,0 +1,7 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+    "terminal.integrated.showCommandHint": false,
+    "editor.fontFamily": "'d2 coding', Menlo, Monaco, 'Courier New', monospace",
+    "diffEditor.ignoreTrimWhitespace": false,
+    "window.autoDetectColorScheme": false
+}
