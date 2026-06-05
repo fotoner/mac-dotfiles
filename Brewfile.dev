@@ -1,4 +1,5 @@
 tap "supabase/tap"
+tap "facebook/fb"
 
 # Modern CLI basics
 brew "bat"
@@ -14,21 +15,46 @@ brew "ripgrep"
 brew "tmux"
 brew "tree"
 
-# Language/runtime tooling
+# Editors / dev utilities
+brew "neovim"
+brew "vim"
+brew "lazygit"
+brew "shfmt"
+brew "stylua"
+brew "tree-sitter-cli"
+
+# Cloud / networking
+brew "awscli"
+brew "cloudflared"
+
+# Language/runtime tooling (node=nvm, ruby=rbenv, pnpm=corepack)
+brew "rbenv"
+brew "python@3.12"
+brew "python@3.13"
 brew "bun"
 brew "cmake"
 brew "cocoapods"
-brew "node"
 brew "openjdk@21"
+brew "ant"
 brew "pipx"
-brew "pnpm"
-brew "ruby"
 brew "watchman"
 brew "zsh-autosuggestions"
 brew "zsh-completions"
 brew "zsh-syntax-highlighting"
 
-# Project services and utilities used on this machine
+# JDK (cask)
+cask "zulu@17"
+
+# Mobile / iOS tooling
+brew "facebook/fb/idb-companion"
+
+# Project services and utilities
 brew "poppler"
 brew "postgresql@14"
 brew "supabase/tap/supabase"
+
+# Node-based dev CLIs (npm globals)
+npm "corepack"
+npm "eas-cli"
+npm "oh-my-mermaid"
+npm "@nestjs/cli"

@@ -4,10 +4,15 @@ cask "cmux"
 cask "cursor"
 cask "docker"
 cask "figma"
+cask "ghostty"
 cask "iterm2"
 cask "notion"
 cask "obsidian"
 cask "raycast"
+cask "tailscale"
+
+# Utilities
+cask "appcleaner"
 
 # Fonts
 cask "font-noto-sans-cjk-kr"

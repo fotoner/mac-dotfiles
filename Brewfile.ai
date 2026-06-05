@@ -1,9 +1,14 @@
-brew "opencode"
+tap "steipete/tap"
 
+# Local LLM runtime
+cask "ollama"
+
+# AI usage menu bar
+cask "codexbar"
+
+# AI coding agents
+brew "opencode"
 npm "@anthropic-ai/claude-code"
 npm "@google/gemini-cli"
 npm "@openai/codex"
-npm "corepack"
-npm "eas-cli"
-npm "oh-my-mermaid"
-npm "openclaw"
+npm "agent-browser"
