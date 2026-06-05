@@ -98,10 +98,6 @@ brewfiles_for_profile() {
       echo "Brewfile.ai"
       ;;
   esac
-
-  if [[ "$INSTALL_VSCODE" -eq 1 ]]; then
-    echo "Brewfile.vscode"
-  fi
 }
 
 run_brew_bundle() {
@@ -132,6 +128,14 @@ main() {
   while IFS= read -r brewfile; do
     run_brew_bundle "$brewfile"
   done < <(brewfiles_for_profile)
+
+  if [[ "$INSTALL_VSCODE" -eq 1 ]]; then
+    if [[ "$DRY_RUN" -eq 1 ]]; then
+      ./scripts/install-editor-extensions.sh --dry-run
+    else
+      ./scripts/install-editor-extensions.sh
+    fi
+  fi
 
   if [[ "$INSTALL_DOTFILES" -eq 1 ]]; then
     if [[ "$DRY_RUN" -eq 1 ]]; then
